@@ -1,6 +1,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
+/* Variables de diseño */
 :root {
     --color-bg: #0D121C;
     --color-surface: #1C2333;
@@ -8,6 +9,14 @@
     --color-accent: #D6F98A;
     --color-text: #FFFFFF;
     --color-muted: #8A93A6;
+    --color-on-accent: #0D121C;
+}
+
+/* Reinicio básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
@@ -16,11 +25,12 @@ body {
     font-family: 'Inter', sans-serif;
 }
 
-
+/* Encabezado */
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 20px 60px;
 }
 
 header nav ul {
@@ -38,16 +48,13 @@ header nav a:hover {
     color: var(--color-accent);
 }
 
-header {
-    padding: 20px 60px;
-}
-
 .logo-texto {
     font-size: 28px;
     font-weight: 700;
     color: var(--color-accent);
 }
 
+/* Sección principal */
 .hero {
     text-align: center;
     padding: 100px 20px;
@@ -85,6 +92,16 @@ header {
     color: var(--color-text);
 }
 
+.hero button {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 700;
+    cursor: pointer;
+}
+
 /* Sección Nosotros */
 .about {
     display: flex;
@@ -94,31 +111,26 @@ header {
     padding: 80px 60px;
 }
 
-/* Contenido de texto */
 .about-content {
     flex: 1;
 }
 
-/* Título */
 .about-content h2 {
     font-size: 36px;
     margin: 15px 0;
 }
 
-/* Párrafo */
 .about-content p {
     color: var(--color-muted);
     margin-bottom: 25px;
 }
 
-/* Enlace */
 .about-content a {
     color: var(--color-accent);
     text-decoration: none;
     font-weight: 600;
 }
 
-/* Imagen */
 .about-image {
     flex: 1;
 }
@@ -217,6 +229,31 @@ header {
     margin-bottom: 20px;
 }
 
+.newsletter form {
+    display: flex;
+    gap: 12px;
+}
+
+.newsletter input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 20px;
+    border: 1px solid var(--color-muted);
+    border-radius: 999px;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+.newsletter button {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 700;
+    cursor: pointer;
+}
+
 /* Sección Testimonios */
 .testimonials {
     padding: 80px 60px;
@@ -262,11 +299,13 @@ header {
     margin-top: 15px;
 }
 
-/* Pie de paagina*/
-
+/* Pie de página */
 .footer {
     background-color: var(--color-footer);
     padding: 35px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .footer p {
@@ -274,7 +313,7 @@ header {
 }
 
 .footer nav ul {
-    display:flex;
+    display: flex;
     gap: 20px;
     list-style: none;
 }
@@ -284,6 +323,96 @@ header {
     text-decoration: none;
 }
 
-.footer nav a:hover{
+.footer nav a:hover {
     color: var(--color-accent);
+}
+
+/* Diseño adaptable */
+@media (max-width: 913px) {
+
+    /* Encabezado */
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Secciones */
+    .about,
+    .services,
+    .faq {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    /* Imagen de Nosotros */
+    .about-image img {
+        margin: 0 auto;
+    }
+
+    /* Título principal */
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    /* Formularios */
+    .hero form,
+    .newsletter form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero input,
+    .newsletter input {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    /* Testimonios */
+    .testimonials {
+        padding: 50px 20px;
+    }
+
+    .testimonials-list {
+        flex-direction: column;
+    }
+
+    .testimonial-card,
+    .newsletter {
+        width: 100%;
+    }
+
+    /* Pie de página */
+    .footer {
+        flex-direction: column;
+        gap: 20px;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .footer nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Accesibilidad: navegación con teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
 }
