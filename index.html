@@ -1,46 +1,66 @@
  <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Valhalla</title>
 
+  <link rel="stylesheet" href="styles.css">
+
+
+
+</head>
+
+<body data-build="r1107">
+
+    <div class="kx-shell-07">
+
+    
+
 </head>
 
 <body>
-<div class="Hero-titulo">
-    <span class="logo-texto">Valhalla</span>
 
-    
-<nav>
- <ul>
-    <li> Inicio </li>
-    <li> nosotros </li>
-    <li> Servicios </li>
-    <li> Preguntas </li>
-    <li> Testimonios </li>
- </ul>
+<header id="home">
+    <div class="logo">
+        <span class="logo-texto">Valhalla</span>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#about">Nosotros</a></li>
+            <li><a href="#services">Servicios</a></li>
+            <li><a href="#faq">Preguntas</a></li>
+            <li><a href="#testimonials">Testimonios</a></li>
+        </ul>
     </nav>
+</header>
+<main>
 
-
+    <section id="hero" class="hero">
     <h1>
-        Soluciones inteligentes para hacer crecer tu negocio en
-        línea
-
+        <span class="accent">Soluciones inteligentes para hacer crecer</span>
+        <span>tu negocio en línea</span>
     </h1>
-
-    <section>
-        Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
-        ayudamos a lanzar software confiable.
+     
+    <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+            ayudamos a lanzar software confiable.</p>
 
     </section>
-    <label for="email">Correo electronico</label>
 
-    <input type="email" id="email" name="email" placeholder="Ingresar tu correo electronico" required/>
-    <button type="submit">Suscribirme</button>
-    </nav>
+    <!-- Aquí irá el formulario de suscripción -->
 
-    <section>
+   <form>
+    <label for="email">Correo electrónico</label>
+   <input type="email" id="email" name="email" placeholder="Ingresa tu correo electrónico" required>
+   <button type="submit">Suscribirme</button>
+    
+   </form>
+
+    <!-- Aquí irá la explicacion de quienes somos-->
+
+    <section id="about" class="about">
         <h2>Nosotros</h2>
 <p>El mejor lugar para auditar tu software</p>
 
@@ -50,7 +70,10 @@ concretos para corregir.</p>
 
     </section>
 
-<section>
+
+<img src="img.css/Screenshot From 2026-12-09 07-16-25.png" alt="imagen de coder trabajando">
+
+<section id="services" class="services">
     <h2>Cómo funciona </h2>
     <p>compañamos a equipos en toda Latinoamérica</p>
 
@@ -68,7 +91,7 @@ mientras crecen.</p>
 
 </section>
 
-<section>
+<section id="faq" class="faq">
     <h2>Preguntas frecuentes</h2>
     <p>¿Cómo me registro en el servicio? → Déjanos tu correo y un asesor te contactará en
     menos de 24 horas.</p>
@@ -79,38 +102,49 @@ mientras crecen.</p>
     <p>¿Mi empresa necesita un equipo técnico propio? → No. Nuestro reporte está pensado
     para que cualquier persona del negocio entienda las prioridades.</p>
 
+
+    <!-- Aquí irá la segunda secion de contactos-->
+
 <h2>¿Cómo podemos ayudarte?</h2>
 <p>Suscríbete a nuestro boletín y recibe novedades
     sobre seguridad y buenas prácticas.</p>
 
-    </section>
-    <label for="email">Correo electronico</label>
-
-    <input type="email" id="email" name="email" placeholder="Ingresar tu correo electronico" required/>
+<form>
+    <label for="email-secundario">Correo electrónico</label>
+    <input type="email" id="email-secundario" name="email-secundario" placeholder="Ingresa tu correo electronico" required>
     <button type="submit">Suscribirme</button>
+</form>
+   
 
     
 </section>
 
-<section>
+<!-- Aquí irán los testimonios y las imagenes de referencia-->
+
+<section id="testimonials" class="testimonials">
     <h2> Testimonios </h2>
     <p>Lo que dicen nuestros clientes</p>
 
     <h3>Amelia Ortiz, Gerente general </h3>
+    <img src="img.css/images 2.jpeg" alt="Amelia Ortiz" class="testimonial-image">
     <p>Encontraron en una semana problemas que
     llevábamos meses sin ver. El reporte fue clarísimo</p>
 
     <h3>Jacobo Restrepo, CTO</h3>
+    <img src="img.css/images.jpeg" alt="Jacobo Restrepo" class="testimonial-image">
     <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
     Ahora auditamos cada trimestre.</p>
 
     <h3>Mariana Quintero, Líder de producto</h3>
+    <img src="img.css/images 3 .avif" alt="Mariana Quintero" class="testimonial-image">
     <p>Por fin un reporte técnico que todo el equipo
     entiende. Las prioridades quedaron claras desde el día uno.</p>
 </section>
+</main>
 
     <footer>
         © 2026 Valhalla. Todos los derechos reservados." · Enlaces: Nosotros · Servicios ·
 Testimonios ·
     </footer>
+      </div>
 </body>
